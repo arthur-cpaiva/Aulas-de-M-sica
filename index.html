@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professor Juquinha - Aulas de Música</title>
+</head>
+
+<body>
+    <h1 align="center">Professor Juquinha - Aulas de Música</h1>
+
+    <br>
+
+    <h2>Sobre o Professor</h2>
+
+    <p>Olá! Meu nome é Juquinha e sou professor de música. Dou aulas de violão, guitarra e reoria musical para
+        iniciantes e alunos intermediários.</p>
+
+    <h2>Instrumentos ensinados</h2>
+    <ul>
+        <li>Violão</li>
+        <li>Guitarra</li>
+        <li>Teoria Musical</li>
+    </ul>
+
+    <hr>
+
+    <h2>Horários de Aula</h2>
+
+    <table border="1px" cellspacing="0">
+        <tr>
+            <th>Dia</th> <!--linha-->
+            <th>Horário</th>
+            <th>Instrumento </th>
+        </tr>
+
+        <tr>
+            <th>Segunda</th>
+            <th>14:00</th>
+            <th>Violão</th>
+        </tr>
+
+        <tr>
+            <th>Quarta</th>
+            <th>16:00</th>
+            <th>Guitarra</th>
+        </tr>
+
+        <tr>
+            <th>Sexta</th>
+            <th>10:00</th>
+            <th>Teoria Musical</th>
+        </tr>
+
+
+    </table>
+
+    <p>Verifique a possibilidade de incluir outros instrumentos.</p>
+
+    <hr>
+
+    <h2>Agende Sua Aula</h2>
+
+    <form>
+        <div>
+            <label for="Nome">Nome:</label>
+            <br>
+            <input type="text" for="nome">
+        </div>
+
+        <br>
+
+        <div>
+            <label for="email">Email:</label>
+            <br>
+            <input type="text" for="email">
+        </div>
+
+        <br>
+
+        <div>
+            <label for="instrumento">Intrumento de Interesse:</label>
+            <br>
+            <input type="text" for="instrumento">
+        </div>
+
+        <br>
+
+        <div>
+            <label for="idade">Idade:</label>
+            <br>
+            <input type="number" for="idade">
+        </div>
+
+        <br>
+
+        <div>
+            <label for="nivel_experência_musical">Nível de Experiência Musical (0 a 10)</label>
+            <input type="range" min="0" max="10" value="5">
+        </div>
+
+        <br>
+
+        <label for="mensagem">Mensagem:</label>
+        <br>
+        <textarea name="mensagem" id="mensagem" rows="2"></textarea>
+        <br>
+    </form>
+    
+    <br>
+    
+    <button type="submit">Enviar</button>
+
+</body>
+
+</html>
